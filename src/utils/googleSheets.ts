@@ -2,9 +2,9 @@ import { GoogleSpreadsheet } from 'google-spreadsheet';
 
 const SPREADSHEET_ID = '1njuK0qbrdrXJRBRLYoeBCUSknRYqDW6y1q-6Nz1ntPU';
 const SHEET_ID =
-  import.meta.env.VITE_GOOGLE_SHEET_TAB_ID || '1064597156'; // gid taba (npr. Natasa Bekvalac: 1394817333)
+  import.meta.env.VITE_GOOGLE_SHEET_TAB_ID || '1394817333'; // gid iz URL-a
 const SHEET_TITLE =
-  import.meta.env.VITE_GOOGLE_SHEET_TITLE || 'Sandra Afrika';
+  import.meta.env.VITE_GOOGLE_SHEET_TITLE || 'Natasa Bekvalac';
 const CACHE_DURATION = 5000; // Bilo je 30000
 
 let doc: GoogleSpreadsheet | null = null;
