@@ -1,8 +1,8 @@
 import { GoogleSpreadsheet } from 'google-spreadsheet';
 
 const SPREADSHEET_ID = '1njuK0qbrdrXJRBRLYoeBCUSknRYqDW6y1q-6Nz1ntPU';
-const SHEET_ID = '1431850372'; // ID Barbara Bobak sheet-a (gid=1431850372)
-const SHEET_TITLE = 'Barbara Bobak'; // Naziv lista
+const SHEET_ID = '1507636203'; // ID Stefan Rasta sheet-a (gid=1507636203)
+const SHEET_TITLE = 'Stefan Rasta'; // Naziv lista
 const CACHE_DURATION = 5000; // Bilo je 30000
 
 let doc: GoogleSpreadsheet | null = null;
