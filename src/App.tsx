@@ -124,6 +124,10 @@ function App() {
   }, [handleTouchStart, handleTouchMove, handleTouchEnd]);
 
   useEffect(() => {
+    document.title = import.meta.env.VITE_APP_TITLE || 'White Rezervacije';
+  }, []);
+
+  useEffect(() => {
     const GOOGLE_API_KEY = 'AIzaSyApyPqZeKJwH2308-uUtFprJ709fS-wrws';
     let intervalId: NodeJS.Timeout;
 

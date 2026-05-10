@@ -1,8 +1,10 @@
 import { GoogleSpreadsheet } from 'google-spreadsheet';
 
 const SPREADSHEET_ID = '1njuK0qbrdrXJRBRLYoeBCUSknRYqDW6y1q-6Nz1ntPU';
-const SHEET_ID = '1064597156'; // ID Sandra Afrika sheet-a (gid=1064597156)
-const SHEET_TITLE = 'Sandra Afrika'; // Naziv lista
+const SHEET_ID =
+  import.meta.env.VITE_GOOGLE_SHEET_TAB_ID || '1064597156'; // gid taba (npr. Natasa Bekvalac: 1394817333)
+const SHEET_TITLE =
+  import.meta.env.VITE_GOOGLE_SHEET_TITLE || 'Sandra Afrika';
 const CACHE_DURATION = 5000; // Bilo je 30000
 
 let doc: GoogleSpreadsheet | null = null;
